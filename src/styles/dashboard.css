@@ -1,0 +1,45 @@
+body{
+    margin:0;
+    background:#f4f5fb;
+    font-family:Arial;
+  }
+  
+  .container{
+    width:90%;
+    margin:auto;
+    padding:30px;
+  }
+  
+  .card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+  }
+  
+  .metrics-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+  }
+  
+  .metric-box{
+    border:1px solid #ddd;
+    padding:20px;
+    border-radius:10px;
+  }
+  
+  .share-row{
+    display:flex;
+    gap:20px;
+  }
+  
+  .share-row input{
+    width:300px;
+    height:40px;
+  }
+  
+  .share-row button{
+    margin-left:10px;
+    height:40px;
+  }
